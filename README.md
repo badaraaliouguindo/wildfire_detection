@@ -23,6 +23,8 @@ Il s’agit d’un projet de vision par ordinateur visant à aider à la **surve
 ---
 
 ### Datsaset
+
+Lien du dataset: https://www.kaggle.com/datasets/abdelghaniaaba/wildfire-prediction-dataset
 Le dataset suit une organisation classique en **trois splits** :  
 - **train** : utilisé pour l’apprentissage  
 - **valid** : utilisé pour le réglage des hyperparamètres  
@@ -113,14 +115,14 @@ Ces visualisations permettent de vérifier :
 
 ---
 
-## 11. Conclusion
+## 7. Conclusion
 
 Ce projet montre comment utiliser efficacement le Transfer Learning pour résoudre un problème de classification d’images complexe.
 Grâce à ResNet50 et quelques étapes de fine-tuning, nous obtenons un modèle rapide, robuste et performant, capable d’aider dans des tâches critiques comme la détection précoce des feux de forêt.
 
 
 
-### Contact
+## Contact
 
 Si vous souhaitez améliorer le projet, ouvrir une issue ou discuter d’une optimisations :
 
